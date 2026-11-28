@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("registro-libros-poo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ef89864a4f235a4db845ee04c7e698bb1b63b140")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+344be445ad13df11ab004aa2c8b0e25e535b7b74")]
 [assembly: System.Reflection.AssemblyProductAttribute("registro-libros-poo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("registro-libros-poo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

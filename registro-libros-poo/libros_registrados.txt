@@ -1,8 +1,8 @@
 ﻿REGISTRO DE LIBROS
-Fecha de generación: 2026-11-25 16:55:29
+Fecha de generación: 2026-11-28 21:28:09
 ------------------------------------------------------------
-Libro 1 | Código: 77 | Título: hola | Autor: yonny | Año: 1995 | Editorial: susaeta | Páginas: 44
-Libro 2 | Código: ui | Título: el hombre que quiso ser | Autor: elver galarga | Año: 2025 | Editorial: nike | Páginas: 145
-Libro 3 | Código: ghj | Título: hola mundo | Autor: robeton | Año: 1986 | Editorial: traveler | Páginas: 499
-Libro 4 | Código: ji | Título: gdlgjsd | Autor: hol | Año: 2000 | Editorial: hg | Páginas: 44
-Libro 5 | Código: gj | Título: gjlg | Autor: gjld | Año: 1998 | Editorial: gji | Páginas: 678
+Libro 1 | Código: 041 | Título: El Estudiante | Autor: juan julio | Año: 1987 | Editorial: JK | Páginas: 456
+Libro 2 | Código: Cosas Que pasan | Título: Cosas | Autor: Alma juana | Año: 1855 | Editorial: GH | Páginas: 134
+Libro 3 | Código: 555 | Título: El Sapo y la Luna | Autor: alen martines | Año: 1995 | Editorial: jum | Páginas: 37
+Libro 4 | Código: E-065 | Título: Numeros | Autor: El profeta | Año: 2016 | Editorial: AAA | Páginas: 500
+Libro 5 | Código: T-45& | Título: Oximoron | Autor: El triangulo | Año: 2000 | Editorial: Relative | Páginas: 150
