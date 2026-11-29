@@ -22,11 +22,11 @@ El programa define la clase `Libros` con las propiedades **código**, **título*
 ## Capturas del Programa Funcionando
 <img width="973" height="553" alt="Screenshot from 2026-11-28 21-28-56" src="https://github.com/user-attachments/assets/830517fc-05b1-4e5c-b8d4-846e034014e2" />
 
-<
+<img width="973" height="553" alt="Screenshot from 2026-11-28 21-25-20" src="https://github.com/user-attachments/assets/b5e21321-d300-4f31-b5e6-7c05eb079966" />
 
 
-### 1. Captura de datos por teclado
-<img width="973" height="348" alt="Screenshot from 2026-11-25 16-08-09" src="https://github.com/user-attachments/assets/ffe19689-313a-49be-bdef-925120abd282" />
+
+
 
 ### 2. Visualización de los datos en pantalla
 <img width="973" height="553" alt="Screenshot from 2026-11-28 21-25-20" src="https://github.com/user-attachments/assets/9368c425-462b-4413-a3dd-d135199837b3" />
