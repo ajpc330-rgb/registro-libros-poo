@@ -20,17 +20,16 @@ El programa define la clase `Libros` con las propiedades **código**, **título*
 ---
 
 ## Capturas del Programa Funcionando
-<img width="973" height="553" alt="Screenshot from 2026-11-28 21-28-56" src="https://github.com/user-attachments/assets/830517fc-05b1-4e5c-b8d4-846e034014e2" />
 
-<img width="973" height="553" alt="Screenshot from 2026-11-28 21-25-20" src="https://github.com/user-attachments/assets/b5e21321-d300-4f31-b5e6-7c05eb079966" />
-
-
-
+<img width="973" height="553" alt="Screenshot from 2026-11-28 21-25-20" src="https://github.com/user-attachments/assets/497c1fc4-f1f9-458a-b8c6-c49ab95a25ba" />
 
 
 ### 2. Visualización de los datos en pantalla
-<img width="973" height="553" alt="Screenshot from 2026-11-28 21-25-20" src="https://github.com/user-attachments/assets/9368c425-462b-4413-a3dd-d135199837b3" />
+<img width="973" height="553" alt="Screenshot from 2026-11-28 21-27-10" src="https://github.com/user-attachments/assets/2a4e49d3-12e1-4c2d-b2b8-5d0f0032f147" />
+<img width="973" height="553" alt="Screenshot from 2026-11-28 21-28-25" src="https://github.com/user-attachments/assets/6767bb5d-b07d-493c-8c4c-eee1936e6c00" />
+
 
 
 ### 3. Archivo de texto con los datos guardados
-![Archivo de texto con los datos guardados](capturas/archivo-texto.png)
+<img width="973" height="553" alt="Screenshot from 2026-11-28 21-28-56" src="https://github.com/user-attachments/assets/771507a9-b040-4164-9bd0-cbf6dcb3d7c7" />
+
