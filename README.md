@@ -1,4 +1,4 @@
-# Registro de Libros — Programación Orientada a Objetos y Archivos de Texto
+# Registro de Libros — Archivos de Texto
 
 Proyecto académico realizado para la asignatura **Algoritmos Computacionales** (Prof. Gamalier Reyes del Carmen) con el propósito de aplicar programación orientada a objetos, arreglos de objetos, entrada de datos por teclado y almacenamiento en archivo de texto.
 
