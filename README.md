@@ -20,14 +20,17 @@ El programa define la clase `Libros` con las propiedades **código**, **título*
 ---
 
 ## Capturas del Programa Funcionando
+<img width="973" height="553" alt="Screenshot from 2026-11-28 21-28-56" src="https://github.com/user-attachments/assets/830517fc-05b1-4e5c-b8d4-846e034014e2" />
 
-Sube tus imágenes a una carpeta llamada `capturas/` dentro del repositorio y reemplaza los nombres si usas otros:
+<
+
 
 ### 1. Captura de datos por teclado
-![Captura de datos por teclado](capturas/captura-datos.png)
+<img width="973" height="348" alt="Screenshot from 2026-11-25 16-08-09" src="https://github.com/user-attachments/assets/ffe19689-313a-49be-bdef-925120abd282" />
 
 ### 2. Visualización de los datos en pantalla
-![Visualización de los datos en pantalla](capturas/muestra-datos.png)
+<img width="973" height="553" alt="Screenshot from 2026-11-28 21-25-20" src="https://github.com/user-attachments/assets/9368c425-462b-4413-a3dd-d135199837b3" />
+
 
 ### 3. Archivo de texto con los datos guardados
 ![Archivo de texto con los datos guardados](capturas/archivo-texto.png)
